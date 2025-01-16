@@ -1,0 +1,11 @@
+RestaurantName,FoodType,Quantity,Location,ExpirationDate,Priority,ContactInfo
+Foodie Delight,Fruits,50,City A,2025-01-31,normal,9876543210
+Green Basket,Vegetables,40,City B,2025-02-05,urgent,9123456789
+Taste of India,Packaged Food,100,City A,2025-01-28,normal,9234567890
+Veggie Hub,Fruits,30,City C,2025-02-10,urgent,9312345678
+The Pizza Place,Packaged Food,60,City B,2025-01-25,normal,9445678901
+Burger Heaven,Meat,80,City A,2025-02-20,normal,9556789012
+Fruits Basket,Fruits,70,City C,2025-02-15,urgent,9657890123
+Healthy Eats,Vegetables,120,City A,2025-03-01,normal,9768901234
+Soup Corner,Packaged Food,150,City C,2025-01-30,urgent,9878902345
+City Diner,Meat,200,City B,2025-02-28,normal,9989013456

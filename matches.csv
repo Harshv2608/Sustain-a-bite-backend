@@ -1,0 +1,11 @@
+Donor,FoodType,QuantityTransferred,Recipient,RecipientLocation,DonorContact,RecipientContact,ExpirationDate,Priority
+Foodie Delight,Fruits,50,Food Bank A,City A,9876543210,1234567890,2025-01-31,normal
+Green Basket,Vegetables,40,Shelter B,City B,9123456789,2345678901,2025-02-05,urgent
+Taste of India,Packaged Food,100,Community Center C,City A,9234567890,3456789012,2025-01-28,normal
+Veggie Hub,Fruits,30,Helping Hands,City C,9312345678,4567890123,2025-02-10,urgent
+The Pizza Place,Packaged Food,60,Harvest Helpers,City B,9445678901,8901234567,2025-01-25,normal
+Burger Heaven,Meat,80,City Soup Kitchen,City A,9556789012,9012345678,2025-02-20,normal
+Fruits Basket,Fruits,50,Helping Hands,City C,9657890123,4567890123,2025-02-15,urgent
+Fruits Basket,Fruits,20,Caring Hearts,City C,9657890123,7890123456,2025-02-15,urgent
+Healthy Eats,Vegetables,60,The Green Garden,City A,9768901234,6789012345,2025-03-01,normal
+City Diner,Meat,150,Meals on Wheels,City B,9989013456,5678901234,2025-02-28,normal

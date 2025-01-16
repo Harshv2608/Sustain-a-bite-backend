@@ -1,0 +1,11 @@
+OrganizationName,FoodType,RecipientLocation,MaxCapacity,Urgency,ContactInfo
+Food Bank A,Fruits,City A,100,urgent,1234567890
+Shelter B,Vegetables,City B,50,normal,2345678901
+Community Center C,Packaged Food,City A,200,urgent,3456789012
+Helping Hands,Fruits,City C,80,normal,4567890123
+Meals on Wheels,Meat,City B,150,urgent,5678901234
+The Green Garden,Vegetables,City A,60,normal,6789012345
+Caring Hearts,Fruits,City C,100,normal,7890123456
+Harvest Helpers,Packaged Food,City B,120,urgent,8901234567
+City Soup Kitchen,Meat,City A,180,normal,9012345678
+Hope Foundation,Fruits,City D,250,urgent,1122334455
