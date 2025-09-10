@@ -1,11 +1,9 @@
-Donor,FoodType,QuantityTransferred,Recipient,RecipientLocation,DonorContact,RecipientContact,ExpirationDate,Priority
-Foodie Delight,Fruits,50,Food Bank A,City A,9876543210,1234567890,2025-01-31,normal
-Green Basket,Vegetables,40,Shelter B,City B,9123456789,2345678901,2025-02-05,urgent
-Taste of India,Packaged Food,100,Community Center C,City A,9234567890,3456789012,2025-01-28,normal
-Veggie Hub,Fruits,30,Helping Hands,City C,9312345678,4567890123,2025-02-10,urgent
-The Pizza Place,Packaged Food,60,Harvest Helpers,City B,9445678901,8901234567,2025-01-25,normal
-Burger Heaven,Meat,80,City Soup Kitchen,City A,9556789012,9012345678,2025-02-20,normal
-Fruits Basket,Fruits,50,Helping Hands,City C,9657890123,4567890123,2025-02-15,urgent
-Fruits Basket,Fruits,20,Caring Hearts,City C,9657890123,7890123456,2025-02-15,urgent
-Healthy Eats,Vegetables,60,The Green Garden,City A,9768901234,6789012345,2025-03-01,normal
-City Diner,Meat,150,Meals on Wheels,City B,9989013456,5678901234,2025-02-28,normal
+Donor,FoodType,QuantityTransferred,Recipient,RecipientLocation,DonorContact,RecipientContact,ExpirationDate,Priority,Distance
+Spice Hub,Rice,5,Community Kitchen,Adyar,1234567890,7778889999,2025-02-20,urgent,0
+Spice Hub,Rice,5,Local Shelter,Nungambakkam,1234567890,5556667777,2025-02-20,urgent,4
+Taste of India,Curry,5,Hope Foundation,T. Nagar,0987654321,4445556666,2025-02-22,normal,0
+Flavor Town,Rice,5,Local Shelter,Nungambakkam,5551234567,5556667777,2025-02-21,urgent,0
+Flavor Town,Rice,3,Charity House,Anna Nagar,5551234567,1112223333,2025-02-21,urgent,4
+Food Fiesta,Curry,8,Food Bank,Mylapore,5559876543,1231231234,2025-02-23,urgent,7
+Food Fiesta,Curry,5,Hope Foundation,T. Nagar,5559876543,4445556666,2025-02-23,urgent,8
+Gourmet Delight,Vegetables,12,Relief Center,Porur,5552223344,3213214321,2025-02-25,normal,4

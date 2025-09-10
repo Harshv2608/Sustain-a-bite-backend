@@ -1,11 +1,9 @@
-RestaurantName,FoodType,Quantity,Location,ExpirationDate,Priority,ContactInfo
-Foodie Delight,Fruits,50,City A,2025-01-31,normal,9876543210
-Green Basket,Vegetables,40,City B,2025-02-05,urgent,9123456789
-Taste of India,Packaged Food,100,City A,2025-01-28,normal,9234567890
-Veggie Hub,Fruits,30,City C,2025-02-10,urgent,9312345678
-The Pizza Place,Packaged Food,60,City B,2025-01-25,normal,9445678901
-Burger Heaven,Meat,80,City A,2025-02-20,normal,9556789012
-Fruits Basket,Fruits,70,City C,2025-02-15,urgent,9657890123
-Healthy Eats,Vegetables,120,City A,2025-03-01,normal,9768901234
-Soup Corner,Packaged Food,150,City C,2025-01-30,urgent,9878902345
-City Diner,Meat,200,City B,2025-02-28,normal,9989013456
+restaurantName,foodType,quantity,location,expirationDate,priority,contactInfo
+Spice Hub,Rice,10,Adyar,2025-02-20,urgent,1234567890
+Taste of India,Curry,5,T. Nagar,2025-02-22,normal,0987654321
+Flavor Town,Rice,8,Nungambakkam,2025-02-21,urgent,5551234567
+Food Fiesta,Curry,15,Velachery,2025-02-23,urgent,5559876543
+Gourmet Delight,Vegetables,12,Tambaram,2025-02-25,normal,5552223344
+jhgut,ghd,2,Anna Nagar,2025-02-14,urgent,9000777654
+rukh,ethyj,23,T. Nagar,2025-02-21,normal,5678
+harsh,wheat,10,T. Nagar,2025-04-20,urgent,9024867060
